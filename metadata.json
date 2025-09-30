@@ -1,0 +1,5 @@
+{
+  "name": "QOOGLE AI Chat",
+  "description": "A conversational AI application powered by Google's QOOGLE API. Users can sign in to ask questions and receive accurate, up-to-date answers in a modern chat interface.",
+  "requestFramePermissions": []
+}
